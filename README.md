@@ -2,7 +2,7 @@
 
 Implementación de Redis con soporte para pub/sub y Redis Cluster, un editor de texto colaborativo, un microservicio de control y persistencia que utiliza la implementación de Redis como backend, y un microservicio de generación de contenido usando LLMs.
 
-![Rust-docs](https://bucket.regexpattern.dev/rusti-docs/563576456-c654b090-b34a-4b41-b604-1709058a6832.webp)
+![Rust-docs](https://assets.regexpattern.dev/rusti-docs/README.webp)
 
 Proyecto realizado durante la cursada de la materia Taller de Programación FIUBA durante el 1C 2025. [Enunciado del proyecto](https://taller-1-fiuba-rust.github.io/proyecto/25C1/proyecto.html).
 
